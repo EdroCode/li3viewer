@@ -739699,5 +739699,2950 @@
         ]
       }
     ]
+  },
+  "296": {
+    "text": "LI3 Automatic Testing\nTests|Groups|Pending groups|Create group|FAQ|Dark mode\n296 - 2026-12-22 [22h]\n295 - 2026-12-22 [18h]\n294 - 2026-12-22 [14h]\n293 - 2026-12-22 [10h]\n292 - 2026-12-21 [22h]\n291 - 2026-12-21 [18h]\n290 - 2026-12-21 [14h]\n289 - 2026-12-21 [10h]\n288 - 2026-12-20 [22h]\n287 - 2026-12-20 [18h]\n286 - 2026-12-20 [14h]\n285 - 2026-12-20 [10h]\nInput used\nLarge private dataset, without invalid entries.\nRepo\tLog\tPDF\tTest\tMake\tExec\tQ1\tQ2\tQ3\tQ4\tQ5\tQ6\tTotal\tVal.\tLeaks MB*\tTime S\tMem MB\nG01\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0.017\t0\t2\nG02\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t42.5\t1989\nG03\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t107.1\t5923\nG04\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0\t68.7\t2012\nG05\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t39.7\t792\nG06\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t50%\t0\t74.2\t1979\nG07\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t100%\t0.017\t62.2\t2680\nG08\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t38.2\t2136\nG09\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t0%\t84%\t100%\t0.017\t59.7\t4216\nG10\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t71.5\t3183\nG11\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t92%\t5%\t83%\t100%\t0.017\t41.1\t1114\nG12\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t32.5\t1628\nG13\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t61.5\t2079\nG14\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t26.1\t967\nG15\t\t2/2\t\t\t\t0%\t6%\t0%\t5%\t0%\t0%\t2%\t100%\t8.965\t12.8\t749\nG16\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t68\t3454\nG17\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t49.4\t4122\nG18\t\t1/2\t\t\t\t100%\t100%\t86%\t5%\t8%\t11%\t48%\t83%\t0.017\t76.6\t5860\nG19\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t37.2\t2559\nG20\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t132.9\t2545\nG21\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t34.7\t841\nG22\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t0%\t0%\t64%\t100%\t0.017\t31.7\t1628\nG23\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t-\t-\t-\nG24\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t36.4\t3910\nG25\t\t1/2\t\t\t\t11%\t6%\t10%\t5%\t8%\t11%\t8%\t50%\t0.017\t11.9\t142\nG26\t\t2/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t28.2\t1391\nG27\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t43.152\t53.6\t6274\nG28\t\t2/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t28.7\t2016\nG29\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t11%\t86%\t100%\t0.017\t82.2\t4820\nG30\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t47.9\t2234\nG31\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t44\t2523\nG32\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t29.1\t3939\nG33\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t35.8\t3912\nG34\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t11%\t86%\t100%\t0\t37.5\t3436\nG35\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t100%\t0.017\t30.3\t2536\nG36\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t125.9\t5922\nG37\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t100%\t0.017\t60.4\t5624\nG38\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t16\t1089\nG39\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t53.2\t4151\nG40\t\t0/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t-\t-\t-\nG41\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t83%\t20.708\t42.7\t3946\nG42\t\t0/2\t\t\t\t100%\t100%\t100%\t100%\t8%\t11%\t68%\t100%\t0.017\t139.1\t5212\nG43\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t23.6\t1592\nG44\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t24.9\t1740\nG45\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0\t15.5\t1319\nG46\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t8.8\t1040\nG47\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t18.7\t785\nG48\t\t0/2\t\t\t\t100%\t100%\t100%\t100%\t8%\t100%\t82%\t100%\t0.017\t110.7\t5826\nG49\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t23.6\t2543\nG50\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t62.2\t2505\nG51\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t37.6\t2458\nG52\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t67.9\t3316\nG53\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t0%\t84%\t100%\t0.017\t52\t2331\nG54\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t22.3\t1959\nG55\t\t1/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t58.3\t2104\nG56\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t50.4\t5043\nG57\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t25.7\t1467\nG58\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0\t-\t-\nG59\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t8%\t11%\t68%\t100%\t0.017\t53.3\t2708\nG60\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t153.9\t2026\nG61\t\t0/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t33.1\t2413\nG62\t\t2/2\t\t\t\t100%\t100%\t100%\t0%\t0%\t0%\t47%\t83%\t0.017\t25.7\t836\nG63\t\t0/2\t\t\t\t100%\t82%\t90%\t0%\t0%\t0%\t43%\t0%\t0.017\t-\t-\nG64\t\t1/2\t\t\t\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t100%\t0.017\t97.3\t5236\nG65\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t-\t-\t-\nG66\t\t1/2\t\t\t\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t0%\t-\t-\t-\nG67\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0\t32\t2082\nG68\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t100%\t0.017\t82.1\t5930\nG69\t\t1/2\t\t\t\t100%\t100%\t86%\t0%\t0%\t0%\t44%\t83%\t0.019\t68.5\t3456\nG70\t\t1/2\t\t\t\t100%\t100%\t100%\t5%\t8%\t11%\t51%\t83%\t0.017\t38.4\t1925\n*Leaks tested with a lite version of the dataset of each run, with its own 5 minute limit.\nStatistics\nTotal runs: 70\nCompleted make percentage: 94%\nCompleted execution percentage: 84%\nCorrect queries percentage: 51%\nAverage leaks (regular dataset): 1MB\nAverage execution time: 51s\nAverage memory usage: 2784MB\nAverage validation score: 78%",
+    "json": [
+      {
+        "url": "https://li3.di.uminho.pt/config.json",
+        "data": {
+          "app": {
+            "name": "LI3 Automatic Testing"
+          },
+          "api": {
+            "baseUrl": "/api"
+          },
+          "groups": {
+            "emailPlaceholder": "numero@alunos.uminho.pt"
+          },
+          "testing": {
+            "queryCount": 6,
+            "projectDirectory": "trabalho-pratico",
+            "buildCommand": "make",
+            "reportPaths": [
+              "trabalho-pratico/relatorio-fase1.pdf",
+              "trabalho-pratico/relatorio-fase2.pdf"
+            ],
+            "testProgramPath": "trabalho-pratico/programa-testes",
+            "mainProgram": "./programa-principal",
+            "dataArgument": "<data-folder>",
+            "inputArgument": "<input>",
+            "leaksNote": "Leaks tested with a lite version of the dataset of each run, with its own 5 minute limit.",
+            "scheduleTimezone": "GMT",
+            "schedules": [
+              {
+                "times": [
+                  "14h",
+                  "22h"
+                ],
+                "dataset": "Large (~1.25GiB)",
+                "invalidEntries": false,
+                "maxMemory": "6 GiB",
+                "maxTime": "5min"
+              },
+              {
+                "times": [
+                  "10h",
+                  "18h"
+                ],
+                "dataset": "Large (~1.25GiB)",
+                "invalidEntries": true,
+                "maxMemory": "6 GiB",
+                "maxTime": "5min"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "url": "https://li3.di.uminho.pt/api/var/faqNotification/",
+        "data": false
+      },
+      {
+        "url": "https://li3.di.uminho.pt/api/test/296/stats",
+        "data": {
+          "totalRuns": 70,
+          "totalSucceededCompiles": 66,
+          "totalSucceededExecs": 59,
+          "totalQueries": 8400,
+          "totalCorrectQueries": 4264,
+          "averageTimeS": 50.9015625,
+          "averageLeaksMb": 1.11812121212121,
+          "averageMemMb": 2783.9671875,
+          "averageValidationScore": 78,
+          "info": "Large private dataset, without invalid entries."
+        }
+      },
+      {
+        "url": "https://li3.di.uminho.pt/api/test",
+        "data": [
+          {
+            "testId": 296,
+            "date": "2026-12-22",
+            "hour": "22h"
+          },
+          {
+            "testId": 295,
+            "date": "2026-12-22",
+            "hour": "18h"
+          },
+          {
+            "testId": 294,
+            "date": "2026-12-22",
+            "hour": "14h"
+          },
+          {
+            "testId": 293,
+            "date": "2026-12-22",
+            "hour": "10h"
+          },
+          {
+            "testId": 292,
+            "date": "2026-12-21",
+            "hour": "22h"
+          },
+          {
+            "testId": 291,
+            "date": "2026-12-21",
+            "hour": "18h"
+          },
+          {
+            "testId": 290,
+            "date": "2026-12-21",
+            "hour": "14h"
+          },
+          {
+            "testId": 289,
+            "date": "2026-12-21",
+            "hour": "10h"
+          },
+          {
+            "testId": 288,
+            "date": "2026-12-20",
+            "hour": "22h"
+          },
+          {
+            "testId": 287,
+            "date": "2026-12-20",
+            "hour": "18h"
+          },
+          {
+            "testId": 286,
+            "date": "2026-12-20",
+            "hour": "14h"
+          },
+          {
+            "testId": 285,
+            "date": "2026-12-20",
+            "hour": "10h"
+          }
+        ]
+      },
+      {
+        "url": "https://li3.di.uminho.pt/api/run/296",
+        "data": [
+          {
+            "testId": 296,
+            "repoId": "G01",
+            "compiled": true,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 0,
+            "maxMemoryMb": 2.432,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 0,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G02",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 42.5,
+            "maxMemoryMb": 1988.656,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G03",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 107.1,
+            "maxMemoryMb": 5923.184,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": false
+          },
+          {
+            "testId": 296,
+            "repoId": "G04",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": 68.7,
+            "maxMemoryMb": 2011.524,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G05",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 39.7,
+            "maxMemoryMb": 792.44,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G06",
+            "compiled": true,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": 74.2,
+            "maxMemoryMb": 1979.388,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 50,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G07",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 62.2,
+            "maxMemoryMb": 2679.564,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G08",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 38.2,
+            "maxMemoryMb": 2135.68,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G09",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 59.7,
+            "maxMemoryMb": 4215.632,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G10",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 71.5,
+            "maxMemoryMb": 3183.472,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G11",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              22,
+              1
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              18
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              18
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 41.1,
+            "maxMemoryMb": 1114.24,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G12",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 32.5,
+            "maxMemoryMb": 1627.776,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G13",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 61.5,
+            "maxMemoryMb": 2078.976,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G14",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 26.1,
+            "maxMemoryMb": 966.572,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G15",
+            "compiled": true,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              16,
+              21,
+              20,
+              24,
+              19
+            ],
+            "nDiffs": [
+              2,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 8.965,
+            "durationS": 12.8,
+            "maxMemoryMb": 749.312,
+            "ignoreLeaks": false,
+            "report2": true,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G16",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 68,
+            "maxMemoryMb": 3453.776,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G17",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 49.4,
+            "maxMemoryMb": 4121.856,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G18",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              18,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              3,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              3,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 76.6,
+            "maxMemoryMb": 5859.892,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G19",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 37.2,
+            "maxMemoryMb": 2559.384,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G20",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 132.9,
+            "maxMemoryMb": 2544.864,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G21",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 34.7,
+            "maxMemoryMb": 841.448,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G22",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 31.7,
+            "maxMemoryMb": 1627.512,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G23",
+            "compiled": false,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": null,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 0,
+            "test": false
+          },
+          {
+            "testId": 296,
+            "repoId": "G24",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 36.4,
+            "maxMemoryMb": 3909.76,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G25",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              2,
+              1,
+              2,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              16,
+              16,
+              19,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              16,
+              16,
+              19,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 11.9,
+            "maxMemoryMb": 141.952,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 50,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G26",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 28.2,
+            "maxMemoryMb": 1390.88,
+            "ignoreLeaks": true,
+            "report2": true,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G27",
+            "compiled": true,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": true,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 43.152,
+            "durationS": 53.6,
+            "maxMemoryMb": 6274.056,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 0,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G28",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 28.7,
+            "maxMemoryMb": 2015.748,
+            "ignoreLeaks": true,
+            "report2": true,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G29",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 82.2,
+            "maxMemoryMb": 4820.388,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G30",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 47.9,
+            "maxMemoryMb": 2233.708,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G31",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 44,
+            "maxMemoryMb": 2523.136,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G32",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 29.1,
+            "maxMemoryMb": 3939.072,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G33",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 35.8,
+            "maxMemoryMb": 3912.192,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G34",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": 37.5,
+            "maxMemoryMb": 3435.636,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G35",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 30.3,
+            "maxMemoryMb": 2536.008,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G36",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 125.9,
+            "maxMemoryMb": 5921.832,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G37",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 60.4,
+            "maxMemoryMb": 5623.748,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G38",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 16,
+            "maxMemoryMb": 1089.408,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G39",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 53.2,
+            "maxMemoryMb": 4151.424,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G40",
+            "compiled": false,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": false,
+            "memoryLeaksMb": null,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 0,
+            "test": false
+          },
+          {
+            "testId": 296,
+            "repoId": "G41",
+            "compiled": true,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 20.708,
+            "durationS": 42.7,
+            "maxMemoryMb": 3945.984,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G42",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              17
+            ],
+            "report": false,
+            "memoryLeaksMb": 0.017,
+            "durationS": 139.1,
+            "maxMemoryMb": 5211.948,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G43",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 23.6,
+            "maxMemoryMb": 1591.552,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G44",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 24.9,
+            "maxMemoryMb": 1740.16,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G45",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": 15.5,
+            "maxMemoryMb": 1318.656,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G46",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 8.8,
+            "maxMemoryMb": 1039.868,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G47",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 18.7,
+            "maxMemoryMb": 784.876,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G48",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              2,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              0
+            ],
+            "report": false,
+            "memoryLeaksMb": 0.017,
+            "durationS": 110.7,
+            "maxMemoryMb": 5826.088,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G49",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 23.6,
+            "maxMemoryMb": 2543.056,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G50",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 62.2,
+            "maxMemoryMb": 2505.344,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G51",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 37.6,
+            "maxMemoryMb": 2458.368,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G52",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 67.9,
+            "maxMemoryMb": 3316.312,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G53",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 52,
+            "maxMemoryMb": 2330.88,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G54",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 22.3,
+            "maxMemoryMb": 1958.82,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G55",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 58.3,
+            "maxMemoryMb": 2104.064,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G56",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 50.4,
+            "maxMemoryMb": 5042.56,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G57",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 25.7,
+            "maxMemoryMb": 1466.624,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G58",
+            "compiled": true,
+            "executed": false,
+            "timeout": true,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 0,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G59",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 53.3,
+            "maxMemoryMb": 2708.032,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G60",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 153.9,
+            "maxMemoryMb": 2025.564,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G61",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": false,
+            "memoryLeaksMb": 0.017,
+            "durationS": 33.1,
+            "maxMemoryMb": 2412.672,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G62",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              21,
+              24,
+              19
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 25.7,
+            "maxMemoryMb": 836.48,
+            "ignoreLeaks": true,
+            "report2": true,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G63",
+            "compiled": true,
+            "executed": false,
+            "timeout": true,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              14,
+              19,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              3,
+              2,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              3,
+              2,
+              21,
+              24,
+              19
+            ],
+            "report": false,
+            "memoryLeaksMb": 0.017,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 0,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G64",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 97.3,
+            "maxMemoryMb": 5236.384,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G65",
+            "compiled": false,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": null,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 0,
+            "test": false
+          },
+          {
+            "testId": 296,
+            "repoId": "G66",
+            "compiled": false,
+            "executed": false,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              18,
+              17,
+              21,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": null,
+            "durationS": null,
+            "maxMemoryMb": null,
+            "ignoreLeaks": false,
+            "report2": false,
+            "validationScore": 0,
+            "test": false
+          },
+          {
+            "testId": 296,
+            "repoId": "G67",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0,
+            "durationS": 32,
+            "maxMemoryMb": 2081.66,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G68",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 82.1,
+            "maxMemoryMb": 5930.388,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 100,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G69",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              18,
+              0,
+              0,
+              0
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              3,
+              21,
+              24,
+              19
+            ],
+            "nDiffs": [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.019,
+            "durationS": 68.5,
+            "maxMemoryMb": 3455.616,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          },
+          {
+            "testId": 296,
+            "repoId": "G70",
+            "compiled": true,
+            "executed": true,
+            "timeout": false,
+            "outOfMemory": false,
+            "correctQueries": [
+              18,
+              17,
+              21,
+              1,
+              2,
+              2
+            ],
+            "wrongQueries": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "nDiffs": [
+              0,
+              0,
+              0,
+              20,
+              22,
+              17
+            ],
+            "report": true,
+            "memoryLeaksMb": 0.017,
+            "durationS": 38.4,
+            "maxMemoryMb": 1925.416,
+            "ignoreLeaks": true,
+            "report2": false,
+            "validationScore": 83,
+            "test": true
+          }
+        ]
+      }
+    ]
   }
 }
